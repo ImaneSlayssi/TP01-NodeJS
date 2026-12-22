@@ -11,7 +11,7 @@ const server = http.createServer((req, res)=>{
   if (req.method==='GET' && req.url ==='/'){
     res.writeHead(200);
     res.end(JSON.stringify({
-      message: 'Bienvenue dans Student API'
+      message: 'Bienvenue dans student API'
     }));}
   else if (req.method==='GET' && req.url ==='/students'){
     res.writeHead(200);
