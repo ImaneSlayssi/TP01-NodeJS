@@ -1,0 +1,40 @@
+const express= require('express');
+const app = express();
+app.use((req, res, next)=>{
+  res.setHeader('Access-Control-Allow-Origin', '*');
+  res.setHeader('Access-Control-Allow-Headers',
+    'Origin, X-Requested-With, Content, Accept, ' +
+    'Content-Type, Authorization');
+  res.setHeader('Access-Control-Allow-Methods',
+    'GET, POST, PUT, DELETE, PATCH, OPTIONS');
+  if (req.method === 'OPTIONS') {
+    return res.sendStatus(204);
+  }
+  next();
+});
+app.use(express.json());
+const stuff =[
+  {_id: "1",
+    title: "Ordinateur portable",
+    description: "Ordinateur HP Core i5",
+    imageUrl: "https://example.com/ordinateur.jpg",
+    price: 4900,
+    userId: "user1"},
+  { _id: "2",
+    title: "Écran Samsung",
+    description: "Écran de 24 pouces",
+    imageUrl: "https://example.com/ecran.jpg",
+    price: 1500,
+    userId: "user1"}];
+app.use(express.json());
+app.get('/api/stuff', (req, res) =>{
+  res.status(200).json(stuff);
+});
+app.post('/api/stuff', (req, res) =>{
+console.log('Titre :', req.body.title);
+console.log('Description :', req.body.description);
+console.log('Prix :', req.body.price);
+console.log('Utilisateur :', req.body.userId);
+  res.status(201).json({ message: 'Objet créé !' });
+});
+module.exports=app;
