@@ -1,0 +1,141 @@
+{
+  "info": {
+    "_postman_id": "af1009de-6834-4435-b511-b03eec8068e6",
+    "name": "TP01-Partie 2",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "61014196",
+    "_collection_link": "https://go.postman.co/collection/61014196-af1009de-6834-4435-b511-b03eec8068e6?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "GET/",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000"
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "GET/api/stuff",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000/api/stuff",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "stuff"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "POST/api/stuff(body,json)",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"title\": \"Clavier\",\r\n  \"description\": \"Clavier mécanique USB\",\r\n  \"imageUrl\": \"https://example.com/clavier.jpg\",\r\n  \"price\": 250,\r\n  \"userId\": \"user2\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:3000/api/stuff",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "stuff"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "GET/api/stuff (apres POST)",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000/api/stuff",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "stuff"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "GET/contact",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000/contact",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "contact"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "OPTIONS/api/stuff",
+      "request": {
+        "method": "OPTIONS",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000/api/stuff",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "stuff"
+          ]
+        }
+      },
+      "response": []
+    }
+  ],
+  "variable": [
+    {
+      "key": "baseUrl ",
+      "value": ""
+    }
+  ]
+}
